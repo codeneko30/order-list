@@ -15,7 +15,7 @@ export default function Home() {
           mainNav={mainNav}
           operationsNav={operationsNav}
           bottomNav={bottomNav}
-        />
+        /> 
 
         <main className="flex-1 px-6 py-8 sm:px-8 lg:px-12">
 
